@@ -1,9 +1,9 @@
 <template>
   <div class="space-y-12 pb-24">
     <PageHeader
-        title="Blog"
+        title="Live / Event"
         :count="allBlogs?.length|| 0"
-        subTitle="记录同好会的点滴与未来计划 · SYNC LOGS"
+        subTitle="舞台上的闪耀瞬间与现场纪实 · ON STAGE"
         :themeColor="themeConfig.primaryColor"
     />
 
