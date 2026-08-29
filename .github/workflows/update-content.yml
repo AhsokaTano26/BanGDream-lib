@@ -1,9 +1,9 @@
 name: Update Content
 
 on:
-  schedule:
-    # Every Monday at 06:00 UTC
-    - cron: "0 6 * * 1"
+#  schedule:
+#    # Every Monday at 06:00 UTC
+#    - cron: "0 6 * * 1"
   workflow_dispatch:
     inputs:
       collections:
